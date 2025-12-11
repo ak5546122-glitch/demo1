@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+// a) Check voting eligibility
+let age = Number(prompt("Enter your age:"));
+if (age >= 18) 
+    {
+        alert("You are eligible to vote.");
+    } 
+    else 
+    {
+        alert("You are NOT eligible to vote.");
+    }
+
+// b) Check even or odd
+let num = Number(prompt("Enter a number:"));
+if (num % 2 === 0) 
+    {
+        alert(num + " is EVEN");
+    } 
+    else 
+    {
+        alert(num + " is ODD");
+    }
+
+// c) Sum of first 10 natural numbers (for loop)
+let sum1 = 0;
+for (let i = 1; i <= 10; i++) 
+    {
+        sum1 += i;
+    }
+    alert("Sum of first 10 natural numbers = " + sum1);
+
+// d) Sum of first 10 even numbers (while loop)
+let sum2 = 0;
+let x = 1;
+while (x <= 10) 
+    {
+        sum2 += 2 * x;
+        x++;
+    }
+    alert("Sum of first 10 even numbers = " + sum2);
+
+// e) Check prime or not (do...while loop)
+let n = Number(prompt("Enter a number to check prime:"));
+let i = 2;
+let prime = true;
+
+    do {
+        if (n % i === 0) 
+        {
+            prime = false;
+            break;
+        }
+        i++;
+    } while (i <= Math.sqrt(n));
+
+    if (n <= 1) prime = false;
+
+    if (prime) 
+    {
+        alert(n + " is PRIME");
+    } 
+    else 
+    {
+        alert(n + " is NOT PRIME");
+    }
+
+</script>
+
+</body>
+</html>
